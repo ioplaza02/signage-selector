@@ -1,7 +1,64 @@
 {
-  "updatedAt": "2026-12-22T22:47:17.361Z",
+  "updatedAt": "2026-12-23T22:37:53.256Z",
   "source": "https://www.iodata.jp/pio/io/lcd/stand.htm",
   "displays": [
+    {
+      "sku": "LCD-MEU751D",
+      "aliases": [
+        "EX-MEU751D"
+      ],
+      "url": "https://www.iodata.jp/product/lcd/4k/lcd-meu1/",
+      "section": "液晶ディスプレイ（65型以上）",
+      "mounts": {
+        "DA-WM2": {
+          "sym": "h",
+          "screw": "M8×20",
+          "notes": [
+            "金具本体の中心とディスプレイの中心は異なります。",
+            "取付時は、液晶パネルは傾けないで、垂直に設置してください。",
+            "スタンドに添付のワッシャーをネジと取付金具の間に入れて取り付けてください。"
+          ]
+        },
+        "DA-WML2": {
+          "sym": "h",
+          "screw": "M8×20",
+          "notes": [
+            "金具本体の中心とディスプレイの中心は異なります。",
+            "スタンドに添付のワッシャーをネジと取付金具の間に入れて取り付けてください。"
+          ]
+        },
+        "DA-ES1": {
+          "sym": "x",
+          "screw": null,
+          "notes": []
+        }
+      },
+      "portraitPowerButton": null,
+      "sizeInch": 43,
+      "widthMm": 1670,
+      "depthMm": 90,
+      "heightMm": 960,
+      "weightKg": 22.3,
+      "brightness": 350,
+      "hours": 18,
+      "dustproof": false,
+      "temperedGlass": false,
+      "mediaPlayer": false,
+      "displayWall": false,
+      "wallMax": null,
+      "tiltNG": true,
+      "portraitNG": true,
+      "ceilingNG": true,
+      "tiltRange": null,
+      "mountPitch": null,
+      "mountInterface": null,
+      "vesa": null,
+      "status": "current",
+      "jan": "4957180194349",
+      "price": null,
+      "priceExTax": null,
+      "openPrice": true
+    },
     {
       "sku": "LCD-U751D-P",
       "aliases": [],
@@ -158,6 +215,63 @@
       "vesa": null,
       "status": "eol",
       "jan": "4957180148731",
+      "price": null,
+      "priceExTax": null,
+      "openPrice": true
+    },
+    {
+      "sku": "LCD-MEU651D",
+      "aliases": [
+        "EX-MEU651D"
+      ],
+      "url": "https://www.iodata.jp/product/lcd/4k/lcd-meu1/",
+      "section": "液晶ディスプレイ（65型以上）",
+      "mounts": {
+        "DA-WM2": {
+          "sym": "h",
+          "screw": "M8×20",
+          "notes": [
+            "金具本体の中心とディスプレイの中心は異なります。",
+            "取付時は、液晶パネルは傾けないで、垂直に設置してください。",
+            "スタンドに添付のワッシャーをネジと取付金具の間に入れて取り付けてください。"
+          ]
+        },
+        "DA-WML2": {
+          "sym": "h",
+          "screw": "M8×20",
+          "notes": [
+            "金具本体の中心とディスプレイの中心は異なります。",
+            "スタンドに添付のワッシャーをネジと取付金具の間に入れて取り付けてください。"
+          ]
+        },
+        "DA-ES1": {
+          "sym": "x",
+          "screw": null,
+          "notes": []
+        }
+      },
+      "portraitPowerButton": null,
+      "sizeInch": 43,
+      "widthMm": 1670,
+      "depthMm": 90,
+      "heightMm": 960,
+      "weightKg": 22.3,
+      "brightness": 350,
+      "hours": 18,
+      "dustproof": false,
+      "temperedGlass": false,
+      "mediaPlayer": false,
+      "displayWall": false,
+      "wallMax": null,
+      "tiltNG": true,
+      "portraitNG": true,
+      "ceilingNG": true,
+      "tiltRange": null,
+      "mountPitch": null,
+      "mountInterface": null,
+      "vesa": null,
+      "status": "current",
+      "jan": "4957180194332",
       "price": null,
       "priceExTax": null,
       "openPrice": true
@@ -443,6 +557,63 @@
       "vesa": "400×200",
       "status": "eol",
       "jan": "4957180134932",
+      "price": null,
+      "priceExTax": null,
+      "openPrice": true
+    },
+    {
+      "sku": "LCD-MEU551D",
+      "aliases": [
+        "EX-MEU551D"
+      ],
+      "url": "https://www.iodata.jp/product/lcd/4k/lcd-meu1/",
+      "section": "液晶ディスプレイ（55～50型）",
+      "mounts": {
+        "DA-WM2": {
+          "sym": "h",
+          "screw": "M6×25",
+          "notes": [
+            "金具本体の中心とディスプレイの中心は異なります。",
+            "取付時は、液晶パネルは傾けないで、垂直に設置してください。",
+            "スタンドに添付のスペーサーをネジと取付金具の間に入れて取り付けてください。"
+          ]
+        },
+        "DA-WML2": {
+          "sym": "h",
+          "screw": "M6×25",
+          "notes": [
+            "金具本体の中心とディスプレイの中心は異なります。",
+            "スタンドに添付のスペーサーをネジと取付金具の間に入れて取り付けてください。"
+          ]
+        },
+        "DA-ES1": {
+          "sym": "x",
+          "screw": null,
+          "notes": []
+        }
+      },
+      "portraitPowerButton": null,
+      "sizeInch": 43,
+      "widthMm": 1670,
+      "depthMm": 90,
+      "heightMm": 960,
+      "weightKg": 22.3,
+      "brightness": 350,
+      "hours": 18,
+      "dustproof": false,
+      "temperedGlass": false,
+      "mediaPlayer": false,
+      "displayWall": false,
+      "wallMax": null,
+      "tiltNG": true,
+      "portraitNG": true,
+      "ceilingNG": true,
+      "tiltRange": null,
+      "mountPitch": null,
+      "mountInterface": null,
+      "vesa": null,
+      "status": "current",
+      "jan": "4957180194325",
       "price": null,
       "priceExTax": null,
       "openPrice": true
@@ -969,6 +1140,60 @@
       "brightness": 350
     },
     {
+      "sku": "LCD-MCU501V",
+      "aliases": [
+        "EX-MCU501V"
+      ],
+      "url": "https://www.iodata.jp/product/lcd/4k/lcd-mcu1/",
+      "section": "液晶ディスプレイ（55～50型）",
+      "mounts": {
+        "DA-WM2": {
+          "sym": "h",
+          "screw": "M6×25",
+          "notes": [
+            "金具本体の中心とディスプレイの中心は異なります。",
+            "取付時は、液晶パネルは傾けないで、垂直に設置してください。",
+            "スタンドに添付のスペーサーをディスプレイと取付金具の間に入れて取り付けてください。"
+          ]
+        },
+        "DA-WML2": {
+          "sym": "x",
+          "screw": null,
+          "notes": []
+        },
+        "DA-ES1": {
+          "sym": "x",
+          "screw": null,
+          "notes": []
+        }
+      },
+      "portraitPowerButton": null,
+      "sizeInch": 43,
+      "widthMm": 1110,
+      "depthMm": 90,
+      "heightMm": 650,
+      "weightKg": 10.9,
+      "brightness": 350,
+      "hours": 18,
+      "dustproof": false,
+      "temperedGlass": false,
+      "mediaPlayer": false,
+      "displayWall": false,
+      "wallMax": null,
+      "tiltNG": true,
+      "portraitNG": true,
+      "ceilingNG": true,
+      "tiltRange": null,
+      "mountPitch": null,
+      "mountInterface": null,
+      "vesa": null,
+      "status": "current",
+      "jan": "4957180194363",
+      "price": null,
+      "priceExTax": null,
+      "openPrice": true
+    },
+    {
       "sku": "LCD-U501V",
       "aliases": [
         "EX-U501V"
@@ -1295,6 +1520,58 @@
       "vesa": "400×200",
       "status": "eol",
       "jan": "4957180126678",
+      "price": null,
+      "priceExTax": null,
+      "openPrice": true
+    },
+    {
+      "sku": "LCD-MCU431D",
+      "aliases": [
+        "EX-MCU431D"
+      ],
+      "url": "https://www.iodata.jp/product/lcd/4k/lcd-mcu1/",
+      "section": "液晶ディスプレイ（49～40型）",
+      "mounts": {
+        "DA-WM2": {
+          "sym": "h",
+          "screw": "M6×15",
+          "notes": [
+            "取付時は、液晶パネルは傾けないで、垂直に設置してください。"
+          ]
+        },
+        "DA-WML2": {
+          "sym": "x",
+          "screw": null,
+          "notes": []
+        },
+        "DA-ES1": {
+          "sym": "x",
+          "screw": null,
+          "notes": []
+        }
+      },
+      "portraitPowerButton": null,
+      "sizeInch": 43,
+      "widthMm": 1110,
+      "depthMm": 90,
+      "heightMm": 650,
+      "weightKg": 10.9,
+      "brightness": 350,
+      "hours": 18,
+      "dustproof": false,
+      "temperedGlass": false,
+      "mediaPlayer": false,
+      "displayWall": false,
+      "wallMax": null,
+      "tiltNG": true,
+      "portraitNG": true,
+      "ceilingNG": true,
+      "tiltRange": null,
+      "mountPitch": null,
+      "mountInterface": null,
+      "vesa": null,
+      "status": "current",
+      "jan": "4957180194356",
       "price": null,
       "priceExTax": null,
       "openPrice": true
